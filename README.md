@@ -16,6 +16,7 @@ pyvizionsdk is a software development kit for Python bindings wrapped from the o
 - Python 3.11
 - Python 3.12
 - Python 3.13
+- Python 3.14
 
 ## How to Install pyvizionsdk
 
