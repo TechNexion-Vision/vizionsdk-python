@@ -27,6 +27,11 @@ pip install pyvizionsdk --extra-index-url https://pypi.vizionsdk.com/root/pyvizi
 ⚠️ **Note for Linux:**  
 If you intend to use the `pyvizion-ctl` tool, please ensure that `~/.local/bin` is included in your `PATH` environment variable.
 
+From version 26.12.2, the Linux wheels no longer include libusb. Install the system libraries first, for example on Debian or Ubuntu:
+```
+sudo apt install libusb-1.0-0 libgstreamer1.0-0 libgstreamer-plugins-base1.0-0
+```
+
 #### [Windows x64](https://developer.technexion.com/docs/vision-software/vizionsdk/python/pyvizionsdk-installation#windows-x64)
 - Windows 10 and 11 (64-bit)
 #### [Linux x64](https://developer.technexion.com/docs/vision-software/vizionsdk/python/pyvizionsdk-installation#linux-x86_64)
@@ -45,6 +50,11 @@ If you intend to use the `pyvizion-ctl` tool, please ensure that `~/.local/bin` 
 - VizionSDK Overview: https://developer.technexion.com/docs/vision-software/vizionsdk
 - VizionSDK Python Installation: https://developer.technexion.com/docs/vision-software/vizionsdk/python/pyvizionsdk-installation
 - VizionSDK API User Guide: https://developer.technexion.com/docs/category/vizionsdk-api
+
+## License
+pyvizionsdk and the samples in this repository are licensed under the [MIT License](LICENSE).
+
+Third-party components, the `VxFx3Cyusb3.dll` plugin (Windows) and the camera firmware images that come with VizionSDK packages are not covered by the MIT License. See the [VizionSDK notice](https://github.com/TechNexion-Vision/vizionsdk/blob/main/NOTICE.md) for details.
 
 ## Related links
 - [Technexion Main Page](https://www.technexion.com/)
